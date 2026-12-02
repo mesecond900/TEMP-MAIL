@@ -1,14 +1,10 @@
 [
-    {
-        "device_id": "9b59b3fe062ce42e",
-        "key": "admin",
-        "expirydate": "31-12-2027",
-        "Allowoffline": true
-    },
-    {
-        "device_id": "9b59b3fe062ce42e",
-        "key": "admins",
-        "expirydate": "15-06-2027",
-        "Allowoffline": false
-    }
+  {
+    "key": "9b59b3fe062ce42e",
+    "device_id": "9b59b3fe062ce42e",
+    "expirydate": "31-12-2099",
+    "Allowoffline": false,
+    "banned": false,
+    "ban_message": ""
+  }
 ]
